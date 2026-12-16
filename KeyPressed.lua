@@ -122,7 +122,7 @@ local function ScanBars()
     local bars = {
         "Action", "MultiBarBottomLeft", "MultiBarBottomRight",
         "MultiBarRight", "MultiBarLeft", "MultiBar5", "MultiBar6", "MultiBar7",
-        "StanceBar", "PetActionBar"
+        "Stance", "PetAction"
     }
 
     for _, barName in ipairs(bars) do

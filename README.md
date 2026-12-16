@@ -1,55 +1,45 @@
-# KeyPressed
+<div align="center">
 
-![Lua](https://img.shields.io/badge/Lua-5.1-00007C?style=for-the-badge&logo=lua&logoColor=white)
-![WoW API](https://img.shields.io/badge/World%20of%20Warcraft-API-1E90FF?style=for-the-badge)
-![Downloads](https://img.shields.io/curseforge/dt/1489703?style=for-the-badge)
-![Retail](https://img.shields.io/badge/WoW-Retail%2012.x%20(Midnight)-blue?style=for-the-badge)
+# ⌨️ KeyPressed
 
-A simple **World of Warcraft addon** that provides visual feedback by highlighting action buttons while their keybinds are pressed.
+![Lua 5.1](https://img.shields.io/badge/Lua_5.1-00007C?style=for-the-badge&logo=lua&logoColor=white) ![WoW Retail 12.x](https://img.shields.io/badge/WoW_Retail_12.x-1E90FF?style=for-the-badge&logo=battledotnet&logoColor=white) [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/keypressed)
 
----
+[![test](https://github.com/Fontihate/KeyPressed/actions/workflows/test.yml/badge.svg)](https://github.com/Fontihate/KeyPressed/actions/workflows/test.yml)
+
+</div>
+
+A lightweight **World of Warcraft** addon that makes your action buttons glow while you hold their keybind, so you always see what you are pressing.
 
 ## ✨ Features
 
-- **Visual Feedback**  
-  Highlights action buttons with a glow effect while the key is held down.
+- **Instant feedback:** the button glows while the key is down and fades out when you release it.
+- **Seven glow styles**, with your own color, opacity, size and an optional pulse.
+- **Every default bar:** main bar, the extra bars, stance and pet bars.
+- **No dependencies**, a single Lua file.
 
-- **Pulse Animation**  
-  Optional pulsating effect while the key is pressed.
+## 📦 Install
 
-- **Fade Out**  
-  Smooth fade-out animation when the key is released.
+From **[CurseForge](https://www.curseforge.com/wow/addons/keypressed)**, or by hand:
 
-- **Customizable Styles**  
-  Choose from **7 different glow textures**.
+1. Download this repository.
+2. Put the `KeyPressed` folder in `World of Warcraft/_retail_/Interface/AddOns/`.
+3. Restart the game, or type `/reload`.
 
-- **Full Color Customization**  
-  Adjust **Red, Green, Blue, and Alpha** channels via sliders.
+## 🎮 Use
 
-- **Adjustable Scale & Intensity**  
-  Control the size and brightness of the glow.
+Type `/kp` to open the settings. Changes apply at once and are saved for your account.
 
----
+| Setting | What it does |
+|---|---|
+| Pulse / Fade out | Animations while holding and on release |
+| Intensity / Size | How bright and how large the glow is |
+| Style | One of seven textures |
+| Color | Red, green, blue and alpha |
 
-## 🚀 Usage
+## 🧠 How it works
 
-Open the settings panel with:
-/kp
+The addon hooks `SetButtonState` on the default action buttons with `hooksecurefunc`. It only listens: it never replaces Blizzard's code or touches what a button does.
 
----
+## 📄 License
 
-## 📦 Installation
-
-1. Download the latest release  
-2. Extract the folder  
-3. Place the `KeyPressed` folder into: World of Warcraft/retail/Interface/AddOns/
-4. Restart the game client or type:
-
----
-
-## 🛠️ Tech
-
-- Lua 5.1  
-- World of Warcraft API (Retail)
-
-
+[MIT](LICENSE) · By [Fontihate](https://github.com/Fontihate)
